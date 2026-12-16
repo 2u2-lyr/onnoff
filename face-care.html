@@ -7,7 +7,7 @@
   <title>얼굴케어 | 온앤오프 에스테틱</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.css">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="face-care.css">
+  <link rel="stylesheet" href="face-care.css?v=68939f1238d0">
 </head>
 <body class="face-detail">
   <a class="button skip" href="#face-care">본문 바로가기</a>
@@ -53,67 +53,80 @@
     </nav>
   </dialog>
 
-  <main id="face-care" tabindex="-1">
-    <section class="detail-intro" aria-labelledby="face-title">
-      <div class="detail-intro-copy">
-        <h1 id="face-title">얼굴케어</h1>
-        <p class="detail-description">
-          오늘의 피부 컨디션에 맞춰 필요한 관리만 섬세하게 조절합니다.
-          상담을 통해 고민과 피부 상태를 확인하고, 건조함이나 민감함 등
-          신경 쓰이는 부분에 집중해 관리합니다. 관리 후에는 집에서 할 수 있는
-          관리 방법을 안내합니다.
-        </p>
-        <ul class="detail-tags" aria-label="관리 키워드">
-          <li>#수분부족</li>
-          <li>#민감피부</li>
-          <li>#피부컨디션</li>
+  <main class="care-detail" id="face-care" tabindex="-1">
+    <section class="care-hero" aria-labelledby="care-title">
+      <div class="care-lead">
+        <p class="care-breadcrumb"><a href="index.html">홈</a> / 얼굴 관리</p>
+        <p class="care-label" lang="en">ON &amp; OFF / 01</p>
+        <h1 id="care-title">얼굴 관리</h1>
+        <p class="care-label care-english" lang="en">FACE CARE</p>
+        <p class="care-description">오늘의 피부 컨디션에 맞춰 필요한 관리만 섬세하게 조절합니다. 상담을 통해 고민과 피부 상태를 확인하고, 신경 쓰이는 부분에 집중합니다.</p>
+        <ul class="care-tags" aria-label="관리 키워드">
+          <li>#수분 부족</li>
+          <li>#민감 피부</li>
+          <li>#피부 컨디션</li>
         </ul>
-        <p class="detail-price">약 60분<br>80,000원~</p>
-        <a class="button detail-booking" href="https://map.naver.com/p/entry/place/2058579749?placePath=%2Fticket%3Fentry%3Dplt%26from%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611231630%26locale%3Dko%26svcName%3Dmap_pcv5&amp;searchType=place&amp;lng=127.3872224&amp;lat=36.3502997&amp;c=15.00,0,0,0,dh">예약하기</a>
+        <div class="care-booking">
+          <a class="button" href="https://map.naver.com/p/entry/place/2058579749" target="_blank" rel="noopener noreferrer">예약하기 <span aria-hidden="true">↗</span></a>
+          <span>약 60분 · 80,000원~</span>
+        </div>
       </div>
-      <div class="detail-photo">
-        <img src="images/face-detail.webp" width="1024" height="1024" alt="온앤오프 에스테틱의 얼굴 관리를 받는 모습">
+      <div class="care-photo">
+        <img src="images/treatment-face.webp" width="840" height="840" alt="얼굴 관리 프로그램 관련 이미지" fetchpriority="high">
+        <p lang="en">YOUR CARE, YOUR PACE.</p>
       </div>
     </section>
 
-    <section class="detail-benefits detail-section" aria-labelledby="benefit-title">
-      <h2 id="benefit-title">어떤 변화를 위한 관리 인가요?</h2>
-      <ul class="detail-benefit-grid">
-        <li>
-          <img src="images/face-care-check.svg" width="80" height="80" alt="">
-          <div><h3>수분 밸런스 케어</h3><p>건조하고 당기는 피부의 균형을 고려한 관리</p></div>
-        </li>
-        <li>
-          <img src="images/face-care-check.svg" width="80" height="80" alt="">
-          <div><h3>피부 컨디션 케어</h3><p>오늘의 상태를 기준으로 필요한 부분에 집중</p></div>
-        </li>
-        <li>
-          <img src="images/face-care-check.svg" width="80" height="80" alt="">
-          <div><h3>편안한 관리 경험</h3><p>선호하는 강도와 부담을 고려한 과정</p></div>
-        </li>
-      </ul>
+    <section class="care-panel" aria-labelledby="care-benefits-title">
+      <div class="care-panel-inner">
+        <div class="care-section-labels" lang="en"><span>01 / WHY THIS CARE</span><span>PERSONALIZED FOR YOU</span></div>
+        <div class="care-section-title">
+          <h2 id="care-benefits-title">어떤 변화를 위한 관리인가요?</h2>
+          <p>현재 상태와 원하는 방향을 함께 살펴봅니다.</p>
+        </div>
+        <ul class="care-benefit-grid" role="list">
+          <li><span class="care-label">01</span><div><h3>수분 밸런스 케어</h3><p>건조하고 당기는 피부의 균형을 고려한 관리</p></div></li>
+          <li><span class="care-label">02</span><div><h3>피부 컨디션 케어</h3><p>오늘의 상태를 기준으로 필요한 부분에 집중</p></div></li>
+          <li><span class="care-label">03</span><div><h3>편안한 관리 경험</h3><p>선호하는 강도와 부담을 고려한 과정</p></div></li>
+        </ul>
+      </div>
     </section>
 
-    <section class="detail-process detail-section" aria-labelledby="process-title">
-      <h2 id="process-title">이렇게 관리해요</h2>
-      <ol class="detail-process-grid">
-        <li><div class="detail-process-placeholder" aria-hidden="true"></div><h3><span aria-hidden="true">01</span> CONSULTING</h3><p>현재 고민과 컨디션 확인</p></li>
-        <li><div class="detail-process-placeholder" aria-hidden="true"></div><h3><span aria-hidden="true">02</span> CHECK</h3><p>집중적으로 관리할 부분 확인</p></li>
-        <li><div class="detail-process-placeholder" aria-hidden="true"></div><h3><span aria-hidden="true">03</span> CARE</h3><p>상태와 선호에 맞춰 관리 진행</p></li>
-        <li><div class="detail-process-placeholder" aria-hidden="true"></div><h3><span aria-hidden="true">04</span> FINISH</h3><p>관리 후 상태 확인 및 홈케어 안내</p></li>
-      </ol>
+    <section class="care-panel care-process" aria-labelledby="care-process-title">
+      <div class="care-panel-inner">
+        <div class="care-section-labels" lang="en"><span>02 / HOW WE CARE</span><span>OUR PROCESS</span></div>
+        <div class="care-section-title">
+          <h2 id="care-process-title">나에게 맞춰지는 네 번의 과정.</h2>
+          <p>상담부터 마무리까지 차분하게.</p>
+        </div>
+        <ol class="care-process-grid" role="list">
+          <li><span class="care-label">01 / CONSULTING</span><h3>CONSULTING</h3><p>고민과 컨디션 확인</p></li>
+          <li><span class="care-label">02 / CHECK</span><h3>CHECK</h3><p>집중 관리 부위 확인</p></li>
+          <li><span class="care-label">03 / CARE</span><h3>CARE</h3><p>상태와 선호에 맞춰 진행</p></li>
+          <li><span class="care-label">04 / FINISH</span><h3>FINISH</h3><p>관리 후 홈케어 안내</p></li>
+        </ol>
+      </div>
     </section>
 
-    <section class="detail-information detail-section" aria-labelledby="info-title">
-      <h2 id="info-title">관리 정보</h2>
-      <dl class="detail-info-grid">
-        <div><dt>관리 시간</dt><dd>약 60분</dd></div>
-        <div><dt>관리 부위</dt><dd>얼굴 / 목</dd></div>
-        <div><dt>가격</dt><dd>80,000원~</dd></div>
-        <div><dt>추천 대상</dt><dd>건조함 / 민감함 / 컨디션 관리</dd></div>
-        <div><dt>권장 주기</dt><dd>상담 후 개인별 안내</dd></div>
-        <div><dt>첫 방문</dt><dd>사전 상담 포함</dd></div>
-      </dl>
+    <section class="care-panel" aria-labelledby="care-info-title">
+      <div class="care-panel-inner">
+        <div class="care-section-labels" lang="en"><span>03 / PRACTICAL DETAILS</span><span>BEFORE YOU BOOK</span></div>
+        <div class="care-section-title">
+          <p class="care-label">관리 정보</p>
+          <h2 id="care-info-title">첫 방문 전, 알아두세요.</h2>
+        </div>
+        <dl class="care-info-grid">
+          <div><dt>관리 시간</dt><dd>약 60분</dd></div>
+          <div><dt>관리 부위</dt><dd>얼굴 / 목</dd></div>
+          <div><dt>관리 금액</dt><dd>80,000원~</dd></div>
+          <div><dt>추천 대상</dt><dd>건조함 / 민감함 / 컨디션 관리</dd></div>
+          <div><dt>첫 방문</dt><dd>사전 상담 포함</dd></div>
+        </dl>
+        <div class="care-booking-note">
+          <div><p class="care-label" lang="en">YOUR PERSONAL RITUAL</p><h3>나에게 맞는 관리를 시작해 보세요.</h3></div>
+          <a href="https://map.naver.com/p/entry/place/2058579749" target="_blank" rel="noopener noreferrer">예약 안내 확인 ↗</a>
+        </div>
+      </div>
     </section>
   </main>
 
