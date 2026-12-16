@@ -319,3 +319,137 @@ details[open] summary::after { transform: translateY(2px) rotate(225deg); }
   html { scroll-behavior: auto; }
   .mobile-menu[open] { animation: none; }
 }
+
+/* Treatment cards on the home page */
+#programs {
+  max-width: 1600px;
+  width: 100%;
+  padding-inline: clamp(22px, 5.25vw, 90px);
+  background: #faf6f0;
+}
+
+#programs .care-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: clamp(32px, 4vw, 48px);
+}
+
+#programs .care-card {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid #b7afa6;
+  color: #232322;
+  text-decoration: none;
+  scroll-margin-top: 24px;
+  transition: transform .26s;
+}
+
+#programs .care-card:hover { transform: translateY(-2px); }
+
+#programs .care-image {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1.12;
+  background: #d6c9bb;
+}
+
+#programs .care-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s cubic-bezier(.2, .7, .2, 1);
+}
+
+#programs .care-card:hover .care-image img { transform: scale(1.03); }
+
+#programs .care-number {
+  position: absolute;
+  top: 17px;
+  left: 17px;
+  padding: 8px 12px;
+  background: #fffdf9;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .09em;
+}
+
+#programs .care-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  padding: 23px 0 18px;
+}
+
+#programs .card-kicker {
+  margin-bottom: 11px;
+  color: var(--orange-800);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .15em;
+}
+
+#programs .care-content h3 {
+  font-size: clamp(25px, 2.25vw, 34px);
+  font-weight: 600;
+  letter-spacing: -.055em;
+}
+
+#programs .care-content p:not(.card-kicker) {
+  margin-top: 8px;
+  color: #65615d;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+#programs .circle-arrow {
+  display: grid;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 20px;
+  transition: background .2s, color .2s;
+}
+
+#programs .care-card:is(:hover, :focus-visible) .circle-arrow {
+  border-color: #232322;
+  background: #232322;
+  color: #fff;
+}
+
+#programs .care-footnote {
+  margin-top: auto;
+  padding-bottom: 23px;
+  color: #857d74;
+  font-size: 12px;
+  letter-spacing: -.02em;
+}
+
+@media (max-width: 900px) {
+  #programs .care-grid { gap: 12px; }
+  #programs .care-content h3 { font-size: 26px; }
+  #programs .care-content p:not(.card-kicker) { font-size: 12px; }
+  #programs .care-footnote { font-size: 11px; }
+}
+
+@media (max-width: 640px) {
+  #programs .care-grid { grid-template-columns: 1fr; gap: 34px; }
+  #programs .care-image { aspect-ratio: 1.27; }
+  #programs .care-content { padding-top: 18px; }
+  #programs .care-content h3 { font-size: 28px; }
+  #programs .care-content p:not(.card-kicker) { font-size: 14px; }
+  #programs .care-footnote { font-size: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #programs .care-card,
+  #programs .care-image img,
+  #programs .circle-arrow { transition: none; }
+
+  #programs .care-card:hover,
+  #programs .care-card:hover .care-image img { transform: none; }
+}

@@ -67,42 +67,22 @@
         <p class="eyebrow" lang="en">ON&amp;OFF AESTHETIC</p>
         <h2 id="programs-title">어떤 변화를 위한 관리인가요?</h2>
       </div>
-      <div class="program-grid">
-        <article class="program" id="face">
-          <img src="images/treatment-face.webp" alt="얼굴 관리를 받는 모습" width="405" height="260" loading="lazy">
-          <div class="program-body">
-            <h3>얼굴 관리</h3>
-            <p>미니멀퀵케어, 베이직, 스페셜, 웨딩, 시그니처 윤곽 관리가 있습니다.</p>
-            <div class="actions">
-              <a class="button" href="https://map.naver.com/p/entry/place/2058579749?placePath=%2Fticket%3Fentry%3Dplt%26from%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611231630%26locale%3Dko%26svcName%3Dmap_pcv5&amp;searchType=place&amp;lng=127.3872224&amp;lat=36.3502997&amp;c=15.00,0,0,0,dh" aria-label="얼굴 관리 예약하기">예약하기</a>
-              <a class="button button-outline" href="face-care.html" aria-label="얼굴 관리 상담 받아보기">상담 받아보기</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="program" id="body">
-          <img src="images/treatment-body.webp" alt="바디 관리를 받는 모습" width="405" height="260" loading="lazy">
-          <div class="program-body">
-            <h3>바디 관리</h3>
-            <p>스트레스 케어, 등, 하체, 종아리, 팔, 복부 관리가 있습니다. 산모님은 등과 어깨 관리를 상담할 수 있어요.</p>
-            <div class="actions">
-              <a class="button" href="https://map.naver.com/p/entry/place/2058579749?placePath=%2Fticket%3Fentry%3Dplt%26from%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611231630%26locale%3Dko%26svcName%3Dmap_pcv5&amp;searchType=place&amp;lng=127.3872224&amp;lat=36.3502997&amp;c=15.00,0,0,0,dh" aria-label="바디 관리 예약하기">예약하기</a>
-              <a class="button button-outline" href="body-care.html" aria-label="바디 관리 상담 받아보기">상담 받아보기</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="program" id="special">
-          <img src="images/treatment-special.webp" alt="맞춤 관리를 받는 모습" width="405" height="260" loading="lazy">
-          <div class="program-body">
-            <h3>스페셜 관리</h3>
-            <p>결광톤업필, 5주 완성 신부관리, 2주 완성 승모근 관리 등 1:1 맞춤 프로그램을 만나보세요.</p>
-            <div class="actions">
-              <a class="button" href="https://map.naver.com/p/entry/place/2058579749?placePath=%2Fticket%3Fentry%3Dplt%26from%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202611231630%26locale%3Dko%26svcName%3Dmap_pcv5&amp;searchType=place&amp;lng=127.3872224&amp;lat=36.3502997&amp;c=15.00,0,0,0,dh" aria-label="스페셜 관리 예약하기">예약하기</a>
-              <a class="button button-outline" href="special-care.html" aria-label="스페셜 관리 상담 받아보기">상담 받아보기</a>
-            </div>
-          </div>
-        </article>
+      <div class="care-grid">
+        <a class="care-card" id="face" href="face-care.html" aria-labelledby="face-card-title">
+          <div class="care-image"><img src="images/treatment-face.webp" alt="얼굴 관리 프로그램 이미지" width="405" height="260" loading="lazy"><span class="care-number">01 / FACE</span></div>
+          <div class="care-content"><div><p class="card-kicker">FACE CARE</p><h3 id="face-card-title">얼굴 관리</h3><p>오늘의 피부 컨디션에 맞는 섬세한 케어</p></div><span class="circle-arrow" aria-hidden="true">↗</span></div>
+          <div class="care-footnote">미니멀 퀵케어 · 베이직 · 스페셜 · 웨딩</div>
+        </a>
+        <a class="care-card" id="body" href="body-care.html" aria-labelledby="body-card-title">
+          <div class="care-image"><img src="images/treatment-body.webp" alt="바디 관리 프로그램 이미지" width="405" height="260" loading="lazy"><span class="care-number">02 / BODY</span></div>
+          <div class="care-content"><div><p class="card-kicker">BODY CARE</p><h3 id="body-card-title">바디 관리</h3><p>피로가 쌓인 부위에 집중하는 맞춤 케어</p></div><span class="circle-arrow" aria-hidden="true">↗</span></div>
+          <div class="care-footnote">스트레스 · 등 · 하체 · 종아리 · 복부</div>
+        </a>
+        <a class="care-card" id="special" href="special-care.html" aria-labelledby="special-card-title">
+          <div class="care-image"><img src="images/treatment-special.webp" alt="스페셜 관리 프로그램 이미지" width="405" height="260" loading="lazy"><span class="care-number">03 / SPECIAL</span></div>
+          <div class="care-content"><div><p class="card-kicker">SPECIAL CARE</p><h3 id="special-card-title">스페셜 관리</h3><p>중요한 순간을 위한 1:1 집중 프로그램</p></div><span class="circle-arrow" aria-hidden="true">↗</span></div>
+          <div class="care-footnote">결광톤업필 · 신부관리 · 승모근 관리</div>
+        </a>
       </div>
     </section>
 
