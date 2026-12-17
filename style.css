@@ -192,7 +192,7 @@ body:has(.mobile-menu[open]) { overflow: hidden; }
   word-break: normal;
 }
 .faq { max-width: 1120px; }
-.faq h2 { margin-bottom: 32px; }
+.faq h2 { margin-bottom: 80px; }
 details { border-top: 1px solid var(--line); }
 details:last-child { border-bottom: 1px solid var(--line); }
 summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 44px minmax(0, 1fr) 18px; align-items: center; gap: 12px; padding: 20px 4px; font-weight: 600; }
@@ -202,6 +202,7 @@ details[open] summary::after { transform: translateY(2px) rotate(225deg); }
 .faq-number { font-size: 14px; font-variant-numeric: tabular-nums; }
 .faq details p { padding: 0 34px 20px 60px; color: var(--muted); }
 .footer { background: var(--neutral-900); color: var(--white); padding-block: 52px; }
+.footer.home-footer { padding-block: 80px; }
 .footer .wrap { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
 .footer h2 { font-size: 23px; margin-bottom: 8px; }
 .footer-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
@@ -338,7 +339,7 @@ details[open] summary::after { transform: translateY(2px) rotate(225deg); }
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 22px;
-  margin-top: clamp(32px, 4vw, 48px);
+  margin-top: 80px;
 }
 
 #programs .care-card {
